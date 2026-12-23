@@ -1,0 +1,17 @@
+dgVoodoo 2 - included components license notice
+================================================
+
+Includes unmodified dgVoodoo 2 (2.86.5) component files:
+  DDraw.dll, D3DImm.dll
+Author: Dege - https://dege.freeweb.hu/dgVoodoo2/
+
+Redistribution rights (official dgVoodoo2 General Readme, section 1):
+  "You can freely ship your game or game mod with unmodified individual
+   dgVoodoo components (files) included. If you want to host or
+   re-distribute dgVoodoo as a standalone component for any reason then
+   you must provide the original, unmodified .zip package. You cannot
+   bundle dgVoodoo inside launchers or frameworks, for general use across
+   multiple applications."
+Source: https://dege.freeweb.hu/dgVoodoo2/ReadmeGeneral/
+
+dgVoodoo 2 is (c) Dege 2013-2027. All rights reserved by their author.

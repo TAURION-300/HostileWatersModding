@@ -1,0 +1,46 @@
+THIRD-PARTY NOTICES
+===================
+
+dgVoodoo 2 (included components: DDraw.dll, D3DImm.dll)
+-------------------------------------------------------
+Author: Dege
+Project: dgVoodoo 2 - https://dege.freeweb.hu/dgVoodoo2/
+Included version: 2.86.5 (unmodified individual component files)
+
+The two DLL files are shipped unmodified, byte-for-byte, as separate
+files in the package folder, for use with this Hostile Waters mod only.
+dgVoodoo.conf is the launcher/mod configuration file.
+
+Official redistribution terms (dgVoodoo2 General Readme, section
+"Redistribution rights", https://dege.freeweb.hu/dgVoodoo2/ReadmeGeneral/):
+
+  "You can freely ship your game or game mod with unmodified individual
+   dgVoodoo components (files) included. If you want to host or
+   re-distribute dgVoodoo as a standalone component for any reason then
+   you must provide the original, unmodified .zip package. You cannot
+   bundle dgVoodoo inside launchers or frameworks, for general use across
+   multiple applications."
+
+SHA-256 of the included unmodified components:
+  DDraw.dll  62f1e1b2ac5196f4a74b35b898ba8644322f976026324e2f767a4096bfb58748
+  D3DImm.dll f51507acbb1c5510ab72881eefde5e4dfe6376667546e86ddcf62e6a9ee4923f
+
+
+Wide FOV Hi-Res Launcher (bundled runtime inside the .exe)
+----------------------------------------------------------
+The launcher exe bundles the following third-party runtimes/libraries:
+- Frida - GNU LGPL v2.1 or later - https://frida.re / https://github.com/frida/frida
+- Python 3.12 runtime - PSF License - https://www.python.org/
+- Pillow - HPND / MIT-CMU license - https://python-pillow.org/
+- PyInstaller bootloader - GPL v2 with exception - https://pyinstaller.org/
+
+The launcher source and Frida scripts are available in the project
+repository. Frida is dynamically loaded at runtime; see its license for
+relinking/notice terms.
+
+
+Hostile Waters: Antaeus Rising
+------------------------------
+Game title and game assets belong to their respective rights holders.
+This package contains no game assets and is not affiliated with or
+endorsed by them. A legally owned copy of the game is required.
